@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+requests
+delta-rest-client
+websocket-client  # Required for WebSocket real-time taker data
